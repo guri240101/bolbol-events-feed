@@ -5959,27 +5959,6 @@
       "checkedAt": "2026-11-30T01:45:11.765Z"
     },
     {
-      "id": "concert_notice_18895",
-      "kind": "concert",
-      "title": "[비지정석] 정동하 X 알리 〈SONG : THE BATTLE OF LEGENDS〉 - 고양",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18895",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18895",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-11-30T10:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18895"
-        }
-      ],
-      "checkedAt": "2026-11-30T01:45:11.765Z"
-    },
-    {
       "id": "concert_notice_18889",
       "kind": "concert",
       "title": "나의 히어로 아카데미아 in 콘서트 티켓오픈 안내",
