@@ -1,31 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T09:11:06.205Z",
+  "updatedAt": "2026-12-02T16:02:44.197Z",
   "window": {
-    "from": "2026-12-01",
-    "to": "2027-12-01"
+    "from": "2026-12-03",
+    "to": "2027-12-03"
   },
   "sources": [
     {
       "kind": "festival",
-      "checkedAt": "2026-12-01T09:11:06.205Z",
+      "checkedAt": "2026-12-02T16:02:44.197Z",
       "ok": true,
       "partialFailures": 0,
-      "count": 21
+      "count": 28
     },
     {
       "kind": "concert",
       "checkedAt": "2026-12-01T09:11:06.205Z",
-      "ok": true,
-      "partialFailures": 0,
-      "count": 185
+      "attemptedAt": "2026-12-02T16:02:44.197Z",
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "kind": "marathon",
-      "checkedAt": "2026-12-01T09:11:06.205Z",
+      "checkedAt": "2026-12-02T16:02:44.197Z",
       "ok": true,
       "partialFailures": 0,
-      "count": 138
+      "count": 143
     }
   ],
   "events": [
@@ -43,7 +43,7 @@
       "bookingUrl": "https://www.pajucf.or.kr/business/02_4.php",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_b3b7a23c-c7f6-45db-930a-b139e4d8cd9f",
@@ -59,7 +59,7 @@
       "bookingUrl": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000309006000000",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_cd3921dc-baf4-4033-a3f3-acc739585872",
@@ -75,7 +75,23 @@
       "bookingUrl": "https://litt.ly/gwangbok_treefestival",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "festival_eaa0bbc4-9ee9-4d02-aa97-47cf64b4d923",
+      "kind": "festival",
+      "title": "유성온천 크리스마스축제",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-06",
+      "venue": "유림공원",
+      "region": "대전광역시 유성구",
+      "address": "대전광역시 유성구 어은로 27 (봉명동)",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=eaa0bbc4-9ee9-4d02-aa97-47cf64b4d923",
+      "sourceName": "한국관광공사",
+      "bookingUrl": "http://ysfesta.com/bbs/christmas.php",
+      "bookingLabel": "공식 홈페이지·예약 안내",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61236",
@@ -214,7 +230,7 @@
       "bookingUrl": "https://soomyland.com/main/main.php",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61104",
@@ -385,7 +401,7 @@
       "registrationDate": null,
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hangang-citizen-2026",
@@ -404,7 +420,7 @@
       "registrationDate": "2026-08-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_oakvalley-winter-half-2026",
@@ -423,7 +439,7 @@
       "registrationDate": "2026-09-11",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_gardenfive-life-race-2026",
@@ -442,7 +458,7 @@
       "registrationDate": "2026-09-10",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hug-run-2026",
@@ -461,7 +477,7 @@
       "registrationDate": "2026-10-06",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_earth-ulsan-run-2026",
@@ -480,7 +496,7 @@
       "registrationDate": "2026-11-02",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_moak-trail-run-2026",
@@ -499,7 +515,7 @@
       "registrationDate": "2026-10-26",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yugwansun-peace-marathon-2026",
@@ -518,7 +534,7 @@
       "registrationDate": "2026-11-06",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yeongcheon-garlic-run-2026",
@@ -537,7 +553,7 @@
       "registrationDate": "2026-10-28",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hanam-misa-energy-run-2026",
@@ -556,7 +572,7 @@
       "registrationDate": "2026-08-03",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_sawe-invitational-geumsan-2026",
@@ -575,7 +591,7 @@
       "registrationDate": "2026-09-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61290",
@@ -686,7 +702,7 @@
       "registrationDate": "2026-10-26",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yangsan-half-2026",
@@ -705,7 +721,7 @@
       "registrationDate": "2026-10-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hwang-youngjo-road-race-2026",
@@ -724,7 +740,7 @@
       "registrationDate": "2026-08-14",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_wanju-mangyeong-marathon-2026",
@@ -743,7 +759,7 @@
       "registrationDate": "2026-08-09",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_youth-run-2026",
@@ -762,7 +778,7 @@
       "registrationDate": "2026-09-09",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_daejeon-bomunsan-trail-2026",
@@ -784,7 +800,7 @@
       "registrationDate": "2026-08-28",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jeongeup-gohyang-love-2026",
@@ -803,7 +819,7 @@
       "registrationDate": "2026-09-22",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hwasun-goindol-marathon-2026",
@@ -822,7 +838,7 @@
       "registrationDate": "2026-10-20",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_688a3c80-7d7b-44f0-94f9-bc35d8da095c",
@@ -838,7 +854,7 @@
       "bookingUrl": "https://www.moveseoul.kr/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61237",
@@ -890,7 +906,7 @@
       "registrationDate": "2026-11-03",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_christmas-run-virtual-2026",
@@ -912,7 +928,7 @@
       "registrationDate": "2026-10-16",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_dangdang-chihuahua-virtual-2026-12",
@@ -934,7 +950,7 @@
       "registrationDate": "2026-11-03",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_c21e4c87-57d0-4a32-984d-7c50bec81984",
@@ -950,7 +966,7 @@
       "bookingUrl": "https://nonsan.go.kr/tour/html/sub03/030107.html",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_db0917e8-6f05-4632-9dfd-b1b16c9588d1",
@@ -966,7 +982,23 @@
       "bookingUrl": null,
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "festival_d92518e2-7953-4d7c-9123-912b5fb87510",
+      "kind": "festival",
+      "title": "서울라이트 광화문",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-10",
+      "venue": "광화문광장 일대",
+      "region": "서울특별시 종로구",
+      "address": "서울특별시 종로구 세종대로 지하172 (세종로)",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=d92518e2-7953-4d7c-9123-912b5fb87510",
+      "sourceName": "한국관광공사",
+      "bookingUrl": "https://seoullightgwanghwamun.com/",
+      "bookingLabel": "공식 홈페이지·예약 안내",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_bcd79254-697d-47f5-a408-e022f0e9f7fd",
@@ -982,7 +1014,7 @@
       "bookingUrl": "http://stolantern.com/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_8e3215e7-02ad-488a-997d-979b2b8b682f",
@@ -998,7 +1030,7 @@
       "bookingUrl": "http://www.seoulcl.kr/main/index.html",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_60795",
@@ -1065,7 +1097,7 @@
       "bookingUrl": "https://www.visitbusan.net/v/7xYD",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61378",
@@ -1344,7 +1376,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_seongnam-heritage-run-2026",
@@ -1361,9 +1393,9 @@
       "bookingUrl": "https://charun.co.kr/entryperson",
       "bookingLabel": "주최 측 참가 신청",
       "registrationDate": "2026-10-22",
-      "registrationStatus": "SoldOut",
+      "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_pyeongchang-snow-run-2026",
@@ -1385,7 +1417,7 @@
       "registrationDate": "2026-10-24",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hwaseong-race-2026",
@@ -1404,7 +1436,7 @@
       "registrationDate": "2026-11-04",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jeju-wave-run-2026",
@@ -1423,7 +1455,7 @@
       "registrationDate": "2026-10-08",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_bongdam-alps-trail-2026",
@@ -1442,7 +1474,7 @@
       "registrationDate": "2026-10-26",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hope-dream-run-2026",
@@ -1461,7 +1493,7 @@
       "registrationDate": "2026-07-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_positive-power-marathon-2026",
@@ -1480,7 +1512,7 @@
       "registrationDate": "2026-08-30",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yeongjong-one-more-run-2026",
@@ -1499,7 +1531,7 @@
       "registrationDate": "2026-09-14",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61214",
@@ -1697,7 +1729,7 @@
       "registrationDate": "2026-09-14",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_gijang-athletics-2026",
@@ -1716,7 +1748,7 @@
       "registrationDate": "2026-07-27",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_bamseom-marathon-2026",
@@ -1738,7 +1770,7 @@
       "registrationDate": "2026-07-24",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_busan-geumjeong-sanseong-trail-2026",
@@ -1757,7 +1789,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_iljasan-trail-running-2026",
@@ -1779,7 +1811,7 @@
       "registrationDate": "2026-10-10",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_season-end-marathon-2026",
@@ -1798,7 +1830,7 @@
       "registrationDate": "2026-10-20",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_winter-kingdom-race-2026",
@@ -1817,7 +1849,7 @@
       "registrationDate": "2026-11-04",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_asan-yisunsin-run-festa-2026",
@@ -1833,13 +1865,13 @@
       "officialUrl": "https://yssmarathon.com/",
       "bookingUrl": "https://yssmarathon.com/apply/",
       "bookingLabel": "주최 측 참가 신청",
-      "registrationEndDate": "2026-12-02",
+      "registrationEndDate": "2026-12-06",
       "registrationSourceUrl": "https://runningon.co.kr/races/asan-yisunsin-run-festa-2026",
       "registrationEvidence": "수집 사이트의 접수 FAQ · 조기 마감은 신청 사이트 확인",
       "registrationDate": "2026-11-03",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd",
@@ -1855,7 +1887,7 @@
       "bookingUrl": "https://www.hpftf.or.kr/contentsView.do?pageId=www257",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_5566887b-8ff4-4113-aead-f6f1273daa34",
@@ -1871,7 +1903,7 @@
       "bookingUrl": null,
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_60589",
@@ -1917,6 +1949,22 @@
       "bookingLabel": "YES24 예매",
       "sales": [],
       "checkedAt": "2026-12-01T09:11:06.205Z"
+    },
+    {
+      "id": "festival_ddee73b5-d818-4d73-b06e-8d5294df701b",
+      "kind": "festival",
+      "title": "한강페스티벌",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-27",
+      "venue": "여의도한강공원",
+      "region": "서울특별시 영등포구",
+      "address": "서울시 영등포구 여의도동 8",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=ddee73b5-d818-4d73-b06e-8d5294df701b",
+      "sourceName": "한국관광공사",
+      "bookingUrl": "https://www.seoul.go.kr/festa/hangang/y2026",
+      "bookingLabel": "공식 홈페이지·예약 안내",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61294",
@@ -2193,13 +2241,10 @@
       "officialUrl": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
       "bookingUrl": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
       "bookingLabel": "주최 측 참가 신청",
-      "registrationEndDate": "2026-12-11",
-      "registrationSourceUrl": "https://runningon.co.kr/races/geumsan-yearend-free-2026",
-      "registrationEvidence": "수집 사이트의 접수 FAQ · 조기 마감은 신청 사이트 확인",
       "registrationDate": "2026-11-24",
-      "registrationStatus": "InStock",
+      "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_youngrun-relay-marathon-2026",
@@ -2218,7 +2263,7 @@
       "registrationDate": "2026-08-10",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61200",
@@ -2380,7 +2425,7 @@
       "registrationDate": "2026-09-20",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_60713",
@@ -2460,6 +2505,22 @@
       "checkedAt": "2026-12-01T09:11:06.205Z"
     },
     {
+      "id": "festival_3e01f08f-0d81-473e-9e41-338253f60c6f",
+      "kind": "festival",
+      "title": "대천겨울바다사랑축제",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-27",
+      "venue": "보령머드테마파크, 머드광장",
+      "region": "충청남도 보령시",
+      "address": "충청남도 보령시 고잠2길 55 (신흑동)",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f",
+      "sourceName": "한국관광공사",
+      "bookingUrl": "https://www.mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
+      "bookingLabel": "공식 홈페이지·예약 안내",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
       "id": "festival_10dc8d4b-e6ce-46c8-8778-bf6f579ac953",
       "kind": "festival",
       "title": "수성빛예술제",
@@ -2473,7 +2534,7 @@
       "bookingUrl": "https://sslaf.kr/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_351cd2d7-3873-428b-a508-df9bce612bfc",
@@ -2489,7 +2550,7 @@
       "bookingUrl": "https://ulsansnow.com/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_fa0210d0-c2ce-4388-ae6e-bf81716018c9",
@@ -2505,7 +2566,7 @@
       "bookingUrl": "https://dongjangkun.com/index.php",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61248",
@@ -2980,7 +3041,7 @@
       "registrationDate": "2026-07-28",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_beatempo-korea-2026",
@@ -2999,7 +3060,7 @@
       "registrationDate": "2026-10-06",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61344",
@@ -3228,7 +3289,7 @@
       "registrationDate": "2026-08-25",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61074",
@@ -3355,7 +3416,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61300",
@@ -3416,7 +3477,7 @@
       "bookingUrl": "https://www.ucf.or.kr:478/culturearts/pe_detail.html?pfmIng=1&p_idx=1720&s_idx=&p_kind=&b_id=ucf=",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_513a8a6a-bb81-4f07-ac87-b58b40d14db9",
@@ -3432,7 +3493,23 @@
       "bookingUrl": null,
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "festival_bf544c33-d1f5-48f7-8089-7edd6ae44e18",
+      "kind": "festival",
+      "title": "카운트다운 부산",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "venue": "광안리해수욕장 일원",
+      "region": "부산광역시 수영구",
+      "address": "부산광역시 수영구 광안해변로 219 (광안동)",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=bf544c33-d1f5-48f7-8089-7edd6ae44e18",
+      "sourceName": "한국관광공사",
+      "bookingUrl": "https://www.countdownbusan.co.kr/",
+      "bookingLabel": "공식 홈페이지·예약 안내",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61370",
@@ -3535,7 +3612,7 @@
       "bookingUrl": "https://www.festival700.or.kr/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_saehae-ilchulrun-2027",
@@ -3557,7 +3634,7 @@
       "registrationDate": "2026-10-28",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_sunyang-maenmom-marathon-2027",
@@ -3576,7 +3653,7 @@
       "registrationDate": "2026-11-09",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_geoje-santago-p200-2027",
@@ -3595,7 +3672,7 @@
       "registrationDate": "2026-11-03",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61301",
@@ -3749,7 +3826,7 @@
       "registrationDate": "2026-10-28",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61109",
@@ -3870,7 +3947,7 @@
       "bookingUrl": "https://www.narafestival.com/01_icenara/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61402",
@@ -4050,7 +4127,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61281",
@@ -4093,7 +4170,7 @@
       "registrationDate": "2026-10-12",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yeosu-marine-marathon-2027",
@@ -4112,7 +4189,7 @@
       "registrationDate": "2026-11-09",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jecheon-uirimji-naked-marathon-2027",
@@ -4131,7 +4208,7 @@
       "registrationDate": "2026-11-14",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_mizuno-festa-hybrid-race-2027",
@@ -4153,7 +4230,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61295",
@@ -4184,7 +4261,7 @@
       "bookingUrl": "https://gcwcf.or.kr/w1_c_6_1/5",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61235",
@@ -4224,7 +4301,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "festival_15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61",
@@ -4240,7 +4317,7 @@
       "bookingUrl": "https://www.gongjugunbam.com/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61434",
@@ -4256,6 +4333,38 @@
       "bookingLabel": "YES24 예매",
       "sales": [],
       "checkedAt": "2026-12-01T09:11:06.205Z"
+    },
+    {
+      "id": "festival_2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
+      "kind": "festival",
+      "title": "상주곶감축제",
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-24",
+      "venue": "태평성대 경상감영공원",
+      "region": "경상북도 상주시",
+      "address": "경상북도 상주시 삼백로 323 (복룡동)",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
+      "sourceName": "한국관광공사",
+      "bookingUrl": "https://www.sangju.go.kr/gotgamfestival/",
+      "bookingLabel": "공식 홈페이지·예약 안내",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "festival_c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
+      "kind": "festival",
+      "title": "영동곶감축제",
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-24",
+      "venue": "영동천 하상주차장 일원",
+      "region": "충청북도 영동군",
+      "address": "충청북도 영동군 영동읍 영동천2길 1",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
+      "sourceName": "한국관광공사",
+      "bookingUrl": "http://www.ydfesta.com/",
+      "bookingLabel": "공식 홈페이지·예약 안내",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jeju-4full-2027",
@@ -4274,7 +4383,7 @@
       "registrationDate": "2026-10-09",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_5k-spectacular-run-2027",
@@ -4293,7 +4402,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61416",
@@ -4399,7 +4508,7 @@
       "registrationDate": "2026-11-04",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_snow-trail-run-taebaek-2027",
@@ -4418,7 +4527,7 @@
       "registrationDate": "2026-11-25",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61444",
@@ -4452,7 +4561,7 @@
       "registrationDate": null,
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61406",
@@ -4511,18 +4620,18 @@
       "title": "2027 화성 궁평항 동계훈련 마라톤대회",
       "startDate": "2027-01-30",
       "endDate": "2027-01-30",
-      "venue": "화성특례시 궁평항 일원",
+      "venue": "화성특례시 궁평항 에코팜 테마파크",
       "region": "경기",
-      "address": "화성특례시 궁평항 일원",
+      "address": "경기 화성시 만세구 서신면 영종로안길 24 (화성 에코팜테마파크)",
       "sourceUrl": "https://runningon.co.kr/races/hwaseong-gungpyeong-winter-training-2027",
       "sourceName": "러닝온 공개 일정",
       "officialUrl": "https://kihogprun.co.kr/",
       "bookingUrl": "https://kihogprun.co.kr/",
       "bookingLabel": "주최 측 참가 신청",
       "registrationDate": null,
-      "registrationStatus": "",
+      "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_daegwallyeong-winter-trail-2027",
@@ -4541,7 +4650,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61321",
@@ -4596,7 +4705,7 @@
       "registrationDate": "2026-11-19",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61365",
@@ -4666,7 +4775,7 @@
       "registrationDate": "2026-10-16",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_haenam-ttangkkeut-marathon-2027",
@@ -4685,7 +4794,7 @@
       "registrationDate": null,
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_choco-run-2027",
@@ -4704,7 +4813,7 @@
       "registrationDate": "2026-11-25",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_daegu-bungeoppang-trail-2027",
@@ -4723,7 +4832,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61043",
@@ -4757,7 +4866,7 @@
       "registrationDate": "2026-09-16",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_miryang-arirang-marathon-2027",
@@ -4776,7 +4885,7 @@
       "registrationDate": "2026-11-02",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_cheongju-musimcheon-noeul-2027",
@@ -4795,7 +4904,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hope-young-run-2027",
@@ -4814,7 +4923,7 @@
       "registrationDate": "2026-11-04",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_cheongju-musimcheon-sun-2027",
@@ -4833,7 +4942,7 @@
       "registrationDate": "2026-09-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_60647",
@@ -4873,7 +4982,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_mubak-manse-walk-2027",
@@ -4892,7 +5001,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_justrun10-sejong-2027",
@@ -4911,7 +5020,7 @@
       "registrationDate": "2026-11-24",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_daegu-marathon-2027",
@@ -4928,9 +5037,9 @@
       "bookingUrl": "https://daegumarathon.daegu.go.kr/korAply/index.do",
       "bookingLabel": "주최 측 참가 신청",
       "registrationDate": "2026-11-30",
-      "registrationStatus": "InStock",
+      "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_goguryeo-marathon-2027",
@@ -4949,7 +5058,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jeongeup-donghak-marathon-2027",
@@ -4968,7 +5077,7 @@
       "registrationDate": "2026-11-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_gyeonggi-suwon-half-2027",
@@ -4985,9 +5094,9 @@
       "bookingUrl": "https://ggimarathon.com/ggimarathon/text/join",
       "bookingLabel": "주최 측 참가 신청",
       "registrationDate": "2026-11-20",
-      "registrationStatus": "SoldOut",
+      "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jeonbuk-samiljeol-marathon-2027",
@@ -5006,7 +5115,7 @@
       "registrationDate": "2026-11-30",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_wildfire-prevention-seoul-2027",
@@ -5025,7 +5134,7 @@
       "registrationDate": "2026-11-10",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_busan-hoedongho-myeongpum-trail-2027",
@@ -5044,7 +5153,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61203",
@@ -5081,7 +5190,7 @@
       "registrationDate": "2026-11-05",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_daejeon-trail-speedrun-2027",
@@ -5100,7 +5209,7 @@
       "registrationDate": "2026-11-14",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_nanum-race-seoul-2027",
@@ -5119,7 +5228,7 @@
       "registrationDate": null,
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_muju-bandibul-half-2027",
@@ -5138,7 +5247,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_bucheon-international-10k-2027",
@@ -5157,7 +5266,7 @@
       "registrationDate": "2026-11-10",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_seoul-gwanaksan-myeongpum-trail-2027",
@@ -5176,7 +5285,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_geumsan-insam-wellbeing-2027",
@@ -5195,7 +5304,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_changnyeong-bugok-hotspring-marathon-2027",
@@ -5214,7 +5323,7 @@
       "registrationDate": "2026-12-07",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_korea-open-race-2027",
@@ -5233,7 +5342,7 @@
       "registrationDate": null,
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_namsan-ujeong-2027",
@@ -5252,7 +5361,7 @@
       "registrationDate": "2026-03-22",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_busan-dadaepo-marathon-2027",
@@ -5274,7 +5383,7 @@
       "registrationDate": "2026-11-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_icheon-ceramic-marathon-2027",
@@ -5293,7 +5402,45 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "marathon_youth-race-seongbuk-2027",
+      "kind": "marathon",
+      "title": "제2회 청춘레이스",
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "venue": "우이천 다목적광장",
+      "region": "서울",
+      "address": "우이천 다목적광장",
+      "sourceUrl": "https://runningon.co.kr/races/youth-race-seongbuk-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "https://youngrace.kr/",
+      "bookingUrl": "https://youngrace.kr/",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationDate": "2026-12-01",
+      "registrationStatus": "InStock",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "marathon_seongju-chamoe-marathon-2027",
+      "kind": "marathon",
+      "title": "2027 성주 참외 전국 마라톤 대회",
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "venue": "성주별고을운동장",
+      "region": "경북",
+      "address": "성주별고을운동장",
+      "sourceUrl": "https://runningon.co.kr/races/seongju-chamoe-marathon-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "https://sjmelon.kr/",
+      "bookingUrl": "https://sjmelon.kr/",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationDate": null,
+      "registrationStatus": "",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_pohang-steel-marathon-2027",
@@ -5312,7 +5459,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_seoul-marathon-2027",
@@ -5331,7 +5478,7 @@
       "registrationDate": "2026-06-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_busan-yeongdo-taejongdae-trail-2027",
@@ -5350,7 +5497,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_chuncheon-soyanggang-spring-2027",
@@ -5367,9 +5514,9 @@
       "bookingUrl": "https://ccpmarathon.kr/spring/apply.html",
       "bookingLabel": "주최 측 참가 신청",
       "registrationDate": "2026-12-02",
-      "registrationStatus": "PreOrder",
+      "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_kimdaejung-peace-2027",
@@ -5385,10 +5532,29 @@
       "officialUrl": "https://kdjrun.kr/",
       "bookingUrl": "https://kdjrun.kr/join/register.asp",
       "bookingLabel": "주최 측 참가 신청",
-      "registrationDate": null,
+      "registrationDate": "2026-12-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "marathon_taehwagang-international-marathon-2027",
+      "kind": "marathon",
+      "title": "제24회 태화강 국제마라톤대회",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "venue": "태화강국가정원 야외공연장",
+      "region": "울산",
+      "address": "태화강국가정원 야외공연장",
+      "sourceUrl": "https://runningon.co.kr/races/taehwagang-international-marathon-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "https://www.ulsanmaeilmara.com/",
+      "bookingUrl": "https://www.ulsanmaeilmara.com/",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationDate": "2027-01-01",
+      "registrationStatus": "PreOrder",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hapcheon-cherry-blossom-2027",
@@ -5405,9 +5571,9 @@
       "bookingUrl": "https://hcmrt.or.kr/ko/",
       "bookingLabel": "주최 측 참가 신청",
       "registrationDate": "2026-12-01",
-      "registrationStatus": "InStock",
+      "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yeonggwang-gwangpung-2027",
@@ -5429,7 +5595,7 @@
       "registrationDate": "2026-09-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jeju-mbc-peace-marathon-2027",
@@ -5448,7 +5614,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jangsu-trail-spring-2027",
@@ -5465,9 +5631,9 @@
       "bookingUrl": "https://rocknrun.kr/JTR_registration",
       "bookingLabel": "주최 측 참가 신청",
       "registrationDate": "2026-12-02",
-      "registrationStatus": "PreOrder",
+      "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_61287",
@@ -5501,7 +5667,7 @@
       "registrationDate": "2027-01-04",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yeongju-sobaeksan-marathon-2027",
@@ -5520,26 +5686,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
-    },
-    {
-      "id": "marathon_hanyang-doseong-trail-2027",
-      "kind": "marathon",
-      "title": "2027 서울 한양도성길트레일",
-      "startDate": "2027-04-04",
-      "endDate": "2027-04-04",
-      "venue": "추후 공지",
-      "region": "서울",
-      "address": "추후 공지",
-      "sourceUrl": "https://runningon.co.kr/races/hanyang-doseong-trail-2027",
-      "sourceName": "러닝온 공개 일정",
-      "officialUrl": "http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343",
-      "bookingUrl": "http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343",
-      "bookingLabel": "주최 측 참가 신청",
-      "registrationDate": null,
-      "registrationStatus": "",
-      "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_patagonia-jeju-trail-2027",
@@ -5558,7 +5705,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yangcheon-marathon-2027",
@@ -5577,7 +5724,7 @@
       "registrationDate": "2027-01-05",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_incheon-k-marathon-2027",
@@ -5596,7 +5743,7 @@
       "registrationDate": "2026-10-22",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_seoul-trailrun-2027",
@@ -5615,7 +5762,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_sntr-spring-2027",
@@ -5634,7 +5781,7 @@
       "registrationDate": "2027-01-01",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_gijang-oceanview-marathon-2027",
@@ -5653,7 +5800,7 @@
       "registrationDate": "2026-11-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_utmb-index-17san-90k-2027",
@@ -5672,7 +5819,48 @@
       "registrationDate": "2026-03-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "marathon_hanyang-doseong-trail-2027",
+      "kind": "marathon",
+      "title": "2027 서울 한양도성길트레일",
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "venue": "추후 공지",
+      "region": "서울",
+      "address": "추후 공지",
+      "sourceUrl": "https://runningon.co.kr/races/hanyang-doseong-trail-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343",
+      "bookingUrl": "http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationDate": null,
+      "registrationStatus": "",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "marathon_nanum-race-yongin-2027",
+      "kind": "marathon",
+      "title": "2027 나눔 레이스 인 용인",
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "venue": "세리박 위드 용인",
+      "region": "경기",
+      "address": "세리박 위드 용인",
+      "sourceUrl": "https://runningon.co.kr/races/nanum-race-yongin-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "https://nanumrun.or.kr/main.php",
+      "bookingUrl": "https://nanumrun.or.kr/sub/register.php",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationEndDate": "2026-12-15",
+      "registrationSourceUrl": "https://runningon.co.kr/races/nanum-race-yongin-2027",
+      "registrationEvidence": "수집 사이트의 접수 FAQ · 조기 마감은 신청 사이트 확인",
+      "registrationDate": "2026-11-27",
+      "registrationStatus": "InStock",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_gangneung-okgye-heonhwaro-11k-2027",
@@ -5691,7 +5879,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_pohang-tongil-marathon-2027",
@@ -5704,13 +5892,13 @@
       "address": "포항종합운동장",
       "sourceUrl": "https://runningon.co.kr/races/pohang-tongil-marathon-2027",
       "sourceName": "러닝온 공개 일정",
-      "officialUrl": "http://www.phrun.co.kr/",
-      "bookingUrl": "http://www.phrun.co.kr/",
+      "officialUrl": "https://www.phrun.co.kr/",
+      "bookingUrl": "https://www.phrun.co.kr/",
       "bookingLabel": "주최 측 참가 신청",
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_deogyusan-yukgu-trail-2027",
@@ -5729,7 +5917,7 @@
       "registrationDate": "2026-01-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_baengnyeonsan-ansan-trail-2027",
@@ -5748,7 +5936,7 @@
       "registrationDate": "2026-11-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_mudeungsan-mudolgil-2027",
@@ -5767,7 +5955,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_hyrox-incheon-2027",
@@ -5786,7 +5974,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_sawe-invitational-geumsan-2027",
@@ -5805,7 +5993,7 @@
       "registrationDate": null,
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jirisan-utmb-itra-2027",
@@ -5824,7 +6012,7 @@
       "registrationDate": "2026-05-25",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_seoul-citizen-marathon-2027",
@@ -5843,7 +6031,7 @@
       "registrationDate": "2027-01-18",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_geoje-100k-2027",
@@ -5862,7 +6050,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_geumgang-ultra-marathon-2027",
@@ -5881,7 +6069,7 @@
       "registrationDate": "2026-12-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_saebyeok-gangbyeon-2027",
@@ -5900,7 +6088,26 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
+    },
+    {
+      "id": "marathon_masters-half-2027",
+      "kind": "marathon",
+      "title": "제4회 마스터즈 하프 마라톤",
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "venue": "뚝섬한강공원 수변무대",
+      "region": "서울",
+      "address": "뚝섬한강공원 수변무대",
+      "sourceUrl": "https://runningon.co.kr/races/masters-half-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "https://mastershalf.kr/",
+      "bookingUrl": "https://mastershalf.kr/",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationDate": "2026-12-01",
+      "registrationStatus": "InStock",
+      "sales": [],
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_samsam-trailrun-uijeongbu-2027",
@@ -5919,7 +6126,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_ansan-inwangsan-bugaksan-trail-2027",
@@ -5938,7 +6145,7 @@
       "registrationDate": "2026-07-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jangsu-coolvalley-trail-2027",
@@ -5957,7 +6164,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_uiit-ulleungdo-trail-2027",
@@ -5976,7 +6183,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_cheonggye-beombawi-inreungsan-trail-2027",
@@ -5995,7 +6202,7 @@
       "registrationDate": "2026-06-20",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_yeongnam-alps-9peaks-2027",
@@ -6014,7 +6221,7 @@
       "registrationDate": "2027-04-01",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jangsu-night-trail-2027",
@@ -6033,7 +6240,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jirisan-kimwangi-jongju-2027",
@@ -6052,7 +6259,7 @@
       "registrationDate": "2026-08-16",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_red-food-race-2027",
@@ -6071,7 +6278,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_jangsu-trail-fall-2027",
@@ -6090,7 +6297,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_seorak-gongnyong-utmb-2027",
@@ -6109,7 +6316,7 @@
       "registrationDate": "2026-09-10",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "marathon_asan-yisunsin-trail-2027",
@@ -6128,7 +6335,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
+      "checkedAt": "2026-12-02T16:02:44.197Z"
     },
     {
       "id": "concert_notice_18916",
@@ -6147,27 +6354,6 @@
           "label": "일반예매",
           "at": "2026-12-04T10:00:00+09:00",
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18916"
-        }
-      ],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
-    },
-    {
-      "id": "concert_notice_18915",
-      "kind": "concert",
-      "title": "단독판매 HVOB LIVE IN SEOUL 2027 : 오스트리아 일렉트로닉 듀오 HVOB 첫 내한공연 티켓오픈 안내",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18915",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18915",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-02T09:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18915"
         }
       ],
       "checkedAt": "2026-12-01T09:11:06.205Z"
