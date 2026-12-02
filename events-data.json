@@ -6194,27 +6194,6 @@
       "checkedAt": "2026-12-01T09:11:06.205Z"
     },
     {
-      "id": "concert_notice_18908",
-      "kind": "concert",
-      "title": "단독판매 FUWA vol.1 티켓오픈 안내",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18908",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18908",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-01T20:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18908"
-        }
-      ],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
-    },
-    {
       "id": "concert_notice_18904",
       "kind": "concert",
       "title": "THE GREATEST: 전율 소향 X 김기태 - 안양",
@@ -6231,27 +6210,6 @@
           "label": "일반예매",
           "at": "2026-12-03T11:00:00+09:00",
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18904"
-        }
-      ],
-      "checkedAt": "2026-12-01T09:11:06.205Z"
-    },
-    {
-      "id": "concert_notice_18889",
-      "kind": "concert",
-      "title": "나의 히어로 아카데미아 in 콘서트 티켓오픈 안내",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18889",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18889",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-01T19:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18889"
         }
       ],
       "checkedAt": "2026-12-01T09:11:06.205Z"
