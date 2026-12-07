@@ -6005,27 +6005,6 @@
         }
       ],
       "checkedAt": "2026-12-07T01:40:00.037Z"
-    },
-    {
-      "id": "concert_notice_18913",
-      "kind": "concert",
-      "title": "단독판매 2027 우리들의 발라드2 전국투어 콘서트 - 서울",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18913",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18913",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-07T14:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18913"
-        }
-      ],
-      "checkedAt": "2026-12-07T01:40:00.037Z"
     }
   ]
 }
