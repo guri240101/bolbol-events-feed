@@ -6176,27 +6176,6 @@
       "checkedAt": "2026-12-09T04:29:28.418Z"
     },
     {
-      "id": "concert_notice_18940",
-      "kind": "concert",
-      "title": "[부산] 2027 손태진 전국투어 콘서트 ‘Bon Voyage’ 티켓오픈 안내",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18940",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18940",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-09T14:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18940"
-        }
-      ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
-    },
-    {
       "id": "concert_notice_18926",
       "kind": "concert",
       "title": "〈Shinsei Kamattechan(신세이 카맛테쨩) Extra Live in Seoul「17세의 처방전」〉 티켓 오픈 ..",
