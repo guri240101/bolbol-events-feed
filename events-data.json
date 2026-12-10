@@ -1,31 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T04:29:28.418Z",
+  "updatedAt": "2026-12-10T08:41:21.738Z",
   "window": {
-    "from": "2026-12-09",
-    "to": "2027-12-09"
+    "from": "2026-12-10",
+    "to": "2027-12-10"
   },
   "sources": [
     {
       "kind": "festival",
-      "checkedAt": "2026-12-09T04:29:28.418Z",
+      "checkedAt": "2026-12-10T08:41:21.738Z",
       "ok": true,
       "partialFailures": 0,
-      "count": 29
+      "count": 30
     },
     {
       "kind": "concert",
-      "checkedAt": "2026-12-09T04:29:28.418Z",
+      "checkedAt": "2026-12-10T08:41:21.738Z",
       "ok": true,
       "partialFailures": 0,
-      "count": 181
+      "count": 191
     },
     {
       "kind": "marathon",
-      "checkedAt": "2026-12-09T04:29:28.418Z",
+      "checkedAt": "2026-12-10T08:41:21.738Z",
       "ok": true,
       "partialFailures": 0,
-      "count": 132
+      "count": 135
     }
   ],
   "events": [
@@ -43,7 +43,7 @@
       "bookingUrl": "https://www.pajucf.or.kr/business/02_4.php",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_b3b7a23c-c7f6-45db-930a-b139e4d8cd9f",
@@ -59,7 +59,7 @@
       "bookingUrl": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000309006000000",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_1a902161-320a-4f24-9c9a-80fe5f46c340",
@@ -75,7 +75,7 @@
       "bookingUrl": "https://gangnameyes.com/event/festival",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_cd3921dc-baf4-4033-a3f3-acc739585872",
@@ -91,7 +91,7 @@
       "bookingUrl": "https://litt.ly/gwangbok_treefestival",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_ee90ecd1-8a54-4858-ac6d-b95e7f8d113a",
@@ -107,7 +107,7 @@
       "bookingUrl": "https://soomyland.com/main/main.php",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_animalrun-panda-2026-12",
@@ -123,13 +123,10 @@
       "officialUrl": "https://www.animallace.com/",
       "bookingUrl": "https://www.animallace.com/shop_view/?idx=38",
       "bookingLabel": "주최 측 참가 신청",
-      "registrationEndDate": "2026-12-30",
-      "registrationSourceUrl": "https://runningon.co.kr/races/animalrun-panda-2026-12",
-      "registrationEvidence": "수집 사이트의 접수 FAQ · 조기 마감은 신청 사이트 확인",
       "registrationDate": "2026-11-03",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_christmas-run-virtual-2026",
@@ -145,13 +142,10 @@
       "officialUrl": "https://www.animallace.com/",
       "bookingUrl": "https://www.animallace.com/shop_view/?idx=8",
       "bookingLabel": "주최 측 참가 신청",
-      "registrationEndDate": "2026-12-29",
-      "registrationSourceUrl": "https://runningon.co.kr/races/christmas-run-virtual-2026",
-      "registrationEvidence": "수집 사이트의 접수 FAQ · 조기 마감은 신청 사이트 확인",
       "registrationDate": "2026-10-16",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_dangdang-chihuahua-virtual-2026-12",
@@ -167,13 +161,10 @@
       "officialUrl": "https://www.animallace.com/",
       "bookingUrl": "https://www.animallace.com/shop_view/?idx=32",
       "bookingLabel": "주최 측 참가 신청",
-      "registrationEndDate": "2026-12-30",
-      "registrationSourceUrl": "https://runningon.co.kr/races/dangdang-chihuahua-virtual-2026-12",
-      "registrationEvidence": "수집 사이트의 접수 FAQ · 조기 마감은 신청 사이트 확인",
       "registrationDate": "2026-11-03",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_c21e4c87-57d0-4a32-984d-7c50bec81984",
@@ -189,7 +180,7 @@
       "bookingUrl": "https://nonsan.go.kr/tour/html/sub03/030107.html",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_d92518e2-7953-4d7c-9123-912b5fb87510",
@@ -205,7 +196,7 @@
       "bookingUrl": "https://seoullightgwanghwamun.com/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_bcd79254-697d-47f5-a408-e022f0e9f7fd",
@@ -221,7 +212,7 @@
       "bookingUrl": "http://stolantern.com/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_8e3215e7-02ad-488a-997d-979b2b8b682f",
@@ -237,7 +228,7 @@
       "bookingUrl": "http://www.seoulcl.kr/main/index.html",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60795",
@@ -252,7 +243,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60795",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60700",
@@ -273,7 +264,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18691"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60113",
@@ -288,7 +279,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60113",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_e3602c24-c587-49b6-b966-87e0d55d7f80",
@@ -304,7 +295,7 @@
       "bookingUrl": "https://www.visitbusan.net/v/7xYD",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61378",
@@ -319,7 +310,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61378",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61209",
@@ -334,7 +325,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61209",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61153",
@@ -349,7 +340,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61153",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61101",
@@ -375,7 +366,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18824"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61084",
@@ -390,7 +381,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61084",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61065",
@@ -411,7 +402,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18818"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61052",
@@ -432,7 +423,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18812"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60843",
@@ -447,7 +438,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60843",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60748",
@@ -462,7 +453,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60748",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60745",
@@ -483,7 +474,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18700"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60676",
@@ -504,7 +495,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18699"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60424",
@@ -519,7 +510,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60424",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60203",
@@ -534,7 +525,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60203",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60154",
@@ -549,7 +540,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60154",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_59665",
@@ -564,7 +555,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/59665",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_yonhap-hanam-trail-festival-2026",
@@ -583,7 +574,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_seongnam-heritage-run-2026",
@@ -602,7 +593,7 @@
       "registrationDate": "2026-10-22",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_pyeongchang-snow-run-2026",
@@ -621,7 +612,7 @@
       "registrationDate": "2026-10-24",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jeju-wave-run-2026",
@@ -640,7 +631,7 @@
       "registrationDate": "2026-10-08",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_bongdam-alps-trail-2026",
@@ -659,7 +650,7 @@
       "registrationDate": "2026-10-26",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_hope-dream-run-2026",
@@ -678,7 +669,7 @@
       "registrationDate": "2026-07-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_positive-power-marathon-2026",
@@ -697,7 +688,7 @@
       "registrationDate": "2026-08-30",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_yeongjong-one-more-run-2026",
@@ -716,7 +707,7 @@
       "registrationDate": "2026-09-14",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_hwaseong-race-2026",
@@ -735,7 +726,7 @@
       "registrationDate": "2026-11-04",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61214",
@@ -750,7 +741,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61214",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61135",
@@ -771,7 +762,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18852"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61088",
@@ -786,7 +777,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61088",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61032",
@@ -807,7 +798,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18803"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61014",
@@ -833,7 +824,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18786"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60839",
@@ -854,7 +845,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18761"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60511",
@@ -869,7 +860,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60511",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60422",
@@ -884,7 +875,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60422",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60421",
@@ -899,7 +890,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60421",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60363",
@@ -914,7 +905,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60363",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jinju-marathon-2026",
@@ -933,7 +924,7 @@
       "registrationDate": "2026-09-14",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_gijang-athletics-2026",
@@ -952,7 +943,7 @@
       "registrationDate": "2026-07-27",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_bamseom-marathon-2026",
@@ -971,7 +962,7 @@
       "registrationDate": "2026-07-24",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_busan-geumjeong-sanseong-trail-2026",
@@ -990,7 +981,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_iljasan-trail-running-2026",
@@ -1006,13 +997,10 @@
       "officialUrl": "http://koreatrail.net/home/main.php?link=csno&csno=20181203101612",
       "bookingUrl": "http://koreatrail.net/home/main.php?link=event&einc=eapp&opp=20250225185523&csno=20181203101612",
       "bookingLabel": "주최 측 참가 신청",
-      "registrationEndDate": "2026-12-09",
-      "registrationSourceUrl": "https://runningon.co.kr/races/iljasan-trail-running-2026",
-      "registrationEvidence": "수집 사이트의 접수 FAQ · 조기 마감은 신청 사이트 확인",
       "registrationDate": "2026-10-10",
-      "registrationStatus": "InStock",
+      "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_season-end-marathon-2026",
@@ -1031,7 +1019,7 @@
       "registrationDate": "2026-10-20",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_winter-kingdom-race-2026",
@@ -1050,7 +1038,7 @@
       "registrationDate": "2026-11-04",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_asan-yisunsin-run-festa-2026",
@@ -1069,7 +1057,7 @@
       "registrationDate": "2026-11-03",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_53a97d85-aab6-43f4-bff0-1b1ec4a9c42f",
@@ -1085,7 +1073,7 @@
       "bookingUrl": "https://ddp.or.kr/index.html?menuno=241&siteno=2&bbsno=800&boardno=16&bbstopno=800&act=view&subno=2",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_dc91678e-3dff-402a-986a-7fd5fbfb0743",
@@ -1101,7 +1089,7 @@
       "bookingUrl": "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000403007000000",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd",
@@ -1117,7 +1105,7 @@
       "bookingUrl": "https://www.hpftf.or.kr/contentsView.do?pageId=www257",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_5566887b-8ff4-4113-aead-f6f1273daa34",
@@ -1133,7 +1121,7 @@
       "bookingUrl": null,
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60589",
@@ -1148,7 +1136,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60589",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60544",
@@ -1163,7 +1151,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60544",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60280",
@@ -1178,7 +1166,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60280",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_ddee73b5-d818-4d73-b06e-8d5294df701b",
@@ -1194,7 +1182,7 @@
       "bookingUrl": "https://www.seoul.go.kr/festa/hangang/y2026",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61456",
@@ -1220,7 +1208,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18921"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61294",
@@ -1241,7 +1229,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18872"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61079",
@@ -1256,7 +1244,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61079",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61039",
@@ -1277,7 +1265,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18757"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60949",
@@ -1298,7 +1286,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18781"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60939",
@@ -1313,7 +1301,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60939",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60938",
@@ -1334,7 +1322,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18763"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60934",
@@ -1349,7 +1337,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60934",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60909",
@@ -1364,7 +1352,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60909",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60855",
@@ -1385,7 +1373,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18776"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60702",
@@ -1400,7 +1388,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60702",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60655",
@@ -1414,14 +1402,8 @@
       "sourceName": "YES24 티켓",
       "bookingUrl": "https://ticket.yes24.com/Perf/60655",
       "bookingLabel": "YES24 예매",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-10-15T15:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18665"
-        }
-      ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "sales": [],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60208",
@@ -1436,7 +1418,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60208",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60020",
@@ -1451,7 +1433,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60020",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_59993",
@@ -1466,7 +1448,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/59993",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_59886",
@@ -1481,7 +1463,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/59886",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_geumsan-yearend-free-2026",
@@ -1500,7 +1482,7 @@
       "registrationDate": "2026-11-24",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_youngrun-relay-marathon-2026",
@@ -1519,7 +1501,7 @@
       "registrationDate": "2026-08-10",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61200",
@@ -1540,7 +1522,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18841"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61179",
@@ -1566,7 +1548,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18847"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60905",
@@ -1587,7 +1569,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18768"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60757",
@@ -1602,7 +1584,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60757",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60725",
@@ -1617,7 +1599,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60725",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60698",
@@ -1632,7 +1614,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60698",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_59777",
@@ -1647,7 +1629,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/59777",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_59669",
@@ -1662,7 +1644,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/59669",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_slowrun-marathon-2026",
@@ -1681,7 +1663,7 @@
       "registrationDate": "2026-09-20",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60713",
@@ -1696,7 +1678,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60713",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61142",
@@ -1722,7 +1704,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18853"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60701",
@@ -1737,7 +1719,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60701",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60922",
@@ -1758,7 +1740,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18770"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_3e01f08f-0d81-473e-9e41-338253f60c6f",
@@ -1774,7 +1756,7 @@
       "bookingUrl": "https://www.mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_10dc8d4b-e6ce-46c8-8778-bf6f579ac953",
@@ -1790,7 +1772,7 @@
       "bookingUrl": "https://sslaf.kr/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_351cd2d7-3873-428b-a508-df9bce612bfc",
@@ -1806,7 +1788,7 @@
       "bookingUrl": "https://ulsansnow.com/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_fa0210d0-c2ce-4388-ae6e-bf81716018c9",
@@ -1822,7 +1804,7 @@
       "bookingUrl": "https://dongjangkun.com/index.php",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61248",
@@ -1843,7 +1825,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18859"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61241",
@@ -1858,7 +1840,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61241",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61140",
@@ -1873,7 +1855,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61140",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61127",
@@ -1894,7 +1876,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18813"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60981",
@@ -1909,7 +1891,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60981",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60838",
@@ -1930,7 +1912,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18755"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60769",
@@ -1951,7 +1933,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18723"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60657",
@@ -1966,7 +1948,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60657",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60621",
@@ -1981,7 +1963,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60621",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60536",
@@ -1996,7 +1978,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60536",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_59666",
@@ -2011,7 +1993,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/59666",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61323",
@@ -2026,7 +2008,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61323",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61267",
@@ -2047,7 +2029,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18882"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61224",
@@ -2068,7 +2050,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18860"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61066",
@@ -2089,7 +2071,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18800"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60989",
@@ -2110,7 +2092,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18789"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60976",
@@ -2131,7 +2113,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18780"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60844",
@@ -2146,7 +2128,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60844",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60777",
@@ -2161,7 +2143,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60777",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60729",
@@ -2176,7 +2158,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60729",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60672",
@@ -2197,7 +2179,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18682"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60667",
@@ -2218,7 +2200,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18675"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60571",
@@ -2233,7 +2215,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60571",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60547",
@@ -2248,7 +2230,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60547",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60021",
@@ -2263,7 +2245,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60021",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_59827",
@@ -2278,7 +2260,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/59827",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_osk-seoul-dulle-100mile-winter-2026",
@@ -2297,7 +2279,7 @@
       "registrationDate": "2026-07-28",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_beatempo-korea-2026",
@@ -2316,7 +2298,7 @@
       "registrationDate": "2026-10-06",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61344",
@@ -2337,7 +2319,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18900"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61243",
@@ -2352,7 +2334,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61243",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61207",
@@ -2373,7 +2355,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18833"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61033",
@@ -2388,7 +2370,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61033",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60926",
@@ -2409,7 +2391,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18772"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60779",
@@ -2424,7 +2406,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60779",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60634",
@@ -2445,7 +2427,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18676"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60601",
@@ -2466,7 +2448,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18673"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60546",
@@ -2481,7 +2463,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60546",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60238",
@@ -2496,7 +2478,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60238",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60209",
@@ -2511,7 +2493,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60209",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_59997",
@@ -2526,7 +2508,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/59997",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_korea-season-race-2026",
@@ -2545,7 +2527,7 @@
       "registrationDate": "2026-08-25",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61074",
@@ -2566,7 +2548,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18787"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60892",
@@ -2581,7 +2563,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60892",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60797",
@@ -2596,7 +2578,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60797",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60656",
@@ -2611,7 +2593,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60656",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60604",
@@ -2632,7 +2614,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18674"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60509",
@@ -2647,7 +2629,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60509",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_gyeongju-namsan-tongpo-trail-2026",
@@ -2666,7 +2648,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61300",
@@ -2681,7 +2663,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61300",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61139",
@@ -2696,7 +2678,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61139",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61041",
@@ -2711,7 +2693,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61041",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
@@ -2727,7 +2709,7 @@
       "bookingUrl": "https://www.ucf.or.kr:478/culturearts/pe_detail.html?pfmIng=1&p_idx=1720&s_idx=&p_kind=&b_id=ucf=",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_0d50a35c-916b-4764-87cc-7a6545bfec14",
@@ -2743,7 +2725,7 @@
       "bookingUrl": null,
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_513a8a6a-bb81-4f07-ac87-b58b40d14db9",
@@ -2756,10 +2738,10 @@
       "address": "강원특별자치도 강릉시 경포로 515 (안현동)",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
       "sourceName": "한국관광공사",
-      "bookingUrl": null,
+      "bookingUrl": "https://visitgangneung.net/pub/gnfestival/5263.do",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_bf544c33-d1f5-48f7-8089-7edd6ae44e18",
@@ -2775,7 +2757,7 @@
       "bookingUrl": "https://www.countdownbusan.co.kr/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61370",
@@ -2790,7 +2772,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61370",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61303",
@@ -2805,7 +2787,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61303",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60860",
@@ -2826,7 +2808,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18695"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60845",
@@ -2841,7 +2823,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60845",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60590",
@@ -2855,14 +2837,24 @@
       "sourceName": "YES24 티켓",
       "bookingUrl": "https://ticket.yes24.com/Perf/60590",
       "bookingLabel": "YES24 예매",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-10-13T18:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18637"
-        }
-      ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "sales": [],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "festival_8a2de891-7ad4-422e-8c65-aca20a328f6b",
+      "kind": "festival",
+      "title": "광진구 아차산 새해맞이 축제",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "venue": "아차산 어울림 광장",
+      "region": "서울특별시 광진구",
+      "address": "서울특별시 광진구 워커힐로 127 (광장동)",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8a2de891-7ad4-422e-8c65-aca20a328f6b",
+      "sourceName": "한국관광공사",
+      "bookingUrl": null,
+      "bookingLabel": "공식 홈페이지·예약 안내",
+      "sales": [],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_e79ad504-4e44-46d4-950c-cff9292665c1",
@@ -2878,7 +2870,7 @@
       "bookingUrl": "https://festival700.or.kr/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_saehae-ilchulrun-2027",
@@ -2900,7 +2892,7 @@
       "registrationDate": "2026-10-28",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_sunyang-maenmom-marathon-2027",
@@ -2919,7 +2911,7 @@
       "registrationDate": "2026-11-09",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_geoje-santago-p200-2027",
@@ -2938,7 +2930,7 @@
       "registrationDate": "2026-11-03",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61301",
@@ -2959,7 +2951,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18880"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61130",
@@ -2974,7 +2966,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61130",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60840",
@@ -2989,7 +2981,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60840",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60584",
@@ -3004,7 +2996,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60584",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60212",
@@ -3019,7 +3011,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60212",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61405",
@@ -3034,7 +3026,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61405",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61221",
@@ -3049,7 +3041,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61221",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61202",
@@ -3064,7 +3056,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61202",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61128",
@@ -3085,7 +3077,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18814"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_daegu-newyear-naked-marathon-2027",
@@ -3107,7 +3099,7 @@
       "registrationDate": "2026-10-28",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_neverstop-team-marathon-virtual-2027",
@@ -3129,7 +3121,7 @@
       "registrationDate": "2026-12-08",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61109",
@@ -3144,7 +3136,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61109",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61108",
@@ -3159,7 +3151,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61108",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61113",
@@ -3174,7 +3166,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61113",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61112",
@@ -3189,7 +3181,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61112",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61111",
@@ -3204,7 +3196,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61111",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61110",
@@ -3219,7 +3211,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61110",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61347",
@@ -3234,7 +3226,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61347",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
@@ -3250,7 +3242,7 @@
       "bookingUrl": "https://www.narafestival.com/01_icenara/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61467",
@@ -3265,7 +3257,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61467",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61402",
@@ -3286,7 +3278,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18910"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61380",
@@ -3307,7 +3299,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18906"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61368",
@@ -3328,7 +3320,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18903"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61355",
@@ -3349,7 +3341,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18902"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61288",
@@ -3375,7 +3367,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18845"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60833",
@@ -3396,7 +3388,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18718"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60215",
@@ -3411,7 +3403,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60215",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60147",
@@ -3426,7 +3418,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60147",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_seoul-bulamsan-trail-2027",
@@ -3445,7 +3437,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61281",
@@ -3466,7 +3458,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18881"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jeonmahyeop-newyear-winter-2027",
@@ -3488,7 +3480,7 @@
       "registrationDate": "2026-10-12",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_yeosu-marine-marathon-2027",
@@ -3507,7 +3499,7 @@
       "registrationDate": "2026-11-09",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jecheon-uirimji-naked-marathon-2027",
@@ -3526,7 +3518,7 @@
       "registrationDate": "2026-11-14",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_mizuno-festa-hybrid-race-2027",
@@ -3548,7 +3540,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61379",
@@ -3563,7 +3555,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61379",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61295",
@@ -3578,7 +3570,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61295",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61455",
@@ -3593,7 +3585,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61455",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_e545101d-5bed-4a95-85c2-9ad0b15a84a6",
@@ -3609,7 +3601,7 @@
       "bookingUrl": "https://gcwcf.or.kr/w1_c_6_1/5",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61524",
@@ -3630,7 +3622,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18929"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61468",
@@ -3645,7 +3637,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61468",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61235",
@@ -3666,7 +3658,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18865"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_gwangju-mudeungsan-myeongpum-trail-2027",
@@ -3685,7 +3677,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_ror-grit-songdo-2027",
@@ -3704,7 +3696,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61",
@@ -3720,7 +3712,7 @@
       "bookingUrl": "https://www.gongjugunbam.com/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61434",
@@ -3735,7 +3727,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61434",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
@@ -3751,7 +3743,7 @@
       "bookingUrl": "https://www.sangju.go.kr/gotgamfestival/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "festival_c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
@@ -3767,7 +3759,7 @@
       "bookingUrl": "http://www.ydfesta.com/",
       "bookingLabel": "공식 홈페이지·예약 안내",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jeju-4full-2027",
@@ -3786,7 +3778,7 @@
       "registrationDate": "2026-10-09",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61505",
@@ -3801,7 +3793,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61505",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61469",
@@ -3816,7 +3808,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61469",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61416",
@@ -3837,7 +3829,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18905"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61141",
@@ -3852,7 +3844,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61141",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60901",
@@ -3873,7 +3865,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18766"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60737",
@@ -3888,7 +3880,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60737",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60207",
@@ -3903,7 +3895,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60207",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_polar-bear-marathon-2027",
@@ -3922,7 +3914,7 @@
       "registrationDate": "2026-11-04",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61444",
@@ -3937,7 +3929,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61444",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jeju-10km-2027",
@@ -3956,7 +3948,7 @@
       "registrationDate": null,
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_snow-trail-run-taebaek-2027",
@@ -3975,7 +3967,7 @@
       "registrationDate": "2026-11-25",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61473",
@@ -3990,7 +3982,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61473",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61500",
@@ -4005,7 +3997,28 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61500",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_61543",
+      "kind": "concert",
+      "title": "[진주] 2027 진성 단독 토크콘서트 ＂진성쑈＂",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "venue": "경남문화예술회관 대공연장",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/Perf/61543",
+      "sourceName": "YES24 티켓",
+      "bookingUrl": "https://ticket.yes24.com/Perf/61543",
+      "bookingLabel": "YES24 예매",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-23T13:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18959"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61487",
@@ -4026,7 +4039,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18949"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61454",
@@ -4047,7 +4060,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18941"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61406",
@@ -4068,7 +4081,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18912"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61396",
@@ -4089,7 +4102,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18920"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61322",
@@ -4104,7 +4117,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61322",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60411",
@@ -4119,7 +4132,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60411",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_hwaseong-gungpyeong-winter-training-2027",
@@ -4138,7 +4151,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_daegwallyeong-winter-trail-2027",
@@ -4157,7 +4170,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61321",
@@ -4172,7 +4185,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61321",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61319",
@@ -4193,7 +4206,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18894"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_daegwallyeong-naked-marathon-2027",
@@ -4212,7 +4225,28 @@
       "registrationDate": "2026-11-19",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_61493",
+      "kind": "concert",
+      "title": "김용빈 전국투어 콘서트 ‘동행’ in 전주",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-14",
+      "venue": "한국소리문화의전당 모악당",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/Perf/61493",
+      "sourceName": "YES24 티켓",
+      "bookingUrl": "https://ticket.yes24.com/Perf/61493",
+      "bookingLabel": "YES24 예매",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-15T20:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18966"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61365",
@@ -4227,7 +4261,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61365",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60869",
@@ -4248,7 +4282,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18877"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60837",
@@ -4263,7 +4297,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/60837",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_goheung-nuriho-2027",
@@ -4282,7 +4316,7 @@
       "registrationDate": "2026-10-16",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_haenam-ttangkkeut-marathon-2027",
@@ -4301,7 +4335,7 @@
       "registrationDate": null,
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_choco-run-2027",
@@ -4320,7 +4354,7 @@
       "registrationDate": "2026-11-25",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_daegu-bungeoppang-trail-2027",
@@ -4339,7 +4373,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61043",
@@ -4354,7 +4388,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61043",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_cheongju-musimcheon-sat-2027",
@@ -4373,7 +4407,7 @@
       "registrationDate": "2026-09-16",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_miryang-arirang-marathon-2027",
@@ -4392,7 +4426,7 @@
       "registrationDate": "2026-11-02",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_cheongju-musimcheon-noeul-2027",
@@ -4411,7 +4445,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_hope-young-run-2027",
@@ -4430,7 +4464,7 @@
       "registrationDate": "2026-11-04",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61528",
@@ -4445,7 +4479,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61528",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_cheongju-musimcheon-sun-2027",
@@ -4464,7 +4498,7 @@
       "registrationDate": "2026-09-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_goguryeo-marathon-2027",
@@ -4483,7 +4517,7 @@
       "registrationDate": "2026-12-08",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_60647",
@@ -4497,14 +4531,8 @@
       "sourceName": "YES24 티켓",
       "bookingUrl": "https://ticket.yes24.com/Perf/60647",
       "bookingLabel": "YES24 예매",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-10-22T20:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18664"
-        }
-      ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "sales": [],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_winter-marathon-2027",
@@ -4523,7 +4551,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_mubak-manse-walk-2027",
@@ -4542,7 +4570,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_justrun10-sejong-2027",
@@ -4561,7 +4589,7 @@
       "registrationDate": "2026-11-24",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_daegu-marathon-2027",
@@ -4580,7 +4608,7 @@
       "registrationDate": "2026-11-30",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jeongeup-donghak-marathon-2027",
@@ -4599,7 +4627,7 @@
       "registrationDate": "2026-11-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_gyeonggi-suwon-half-2027",
@@ -4618,7 +4646,7 @@
       "registrationDate": "2026-11-20",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jeonbuk-samiljeol-marathon-2027",
@@ -4637,7 +4665,7 @@
       "registrationDate": "2026-11-30",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_wildfire-prevention-seoul-2027",
@@ -4656,7 +4684,7 @@
       "registrationDate": "2026-11-10",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_busan-hoedongho-myeongpum-trail-2027",
@@ -4675,7 +4703,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61203",
@@ -4690,7 +4718,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61203",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_moneytoday-samiljeol-marathon-2027",
@@ -4709,7 +4737,7 @@
       "registrationDate": "2026-11-05",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_daejeon-trail-speedrun-2027",
@@ -4728,7 +4756,7 @@
       "registrationDate": "2026-11-14",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_nanum-race-seoul-2027",
@@ -4747,7 +4775,7 @@
       "registrationDate": null,
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_muju-bandibul-half-2027",
@@ -4766,7 +4794,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_bucheon-international-10k-2027",
@@ -4785,7 +4813,7 @@
       "registrationDate": "2026-11-10",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_seoul-gwanaksan-myeongpum-trail-2027",
@@ -4804,7 +4832,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_ahn-junggeun-peace-marathon-2027",
@@ -4823,7 +4851,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_geumsan-insam-wellbeing-2027",
@@ -4842,7 +4870,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_changnyeong-bugok-hotspring-marathon-2027",
@@ -4861,7 +4889,7 @@
       "registrationDate": "2026-12-07",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_korea-open-race-2027",
@@ -4880,7 +4908,7 @@
       "registrationDate": null,
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_namsan-ujeong-2027",
@@ -4899,7 +4927,7 @@
       "registrationDate": "2026-03-22",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_busan-dadaepo-marathon-2027",
@@ -4918,7 +4946,7 @@
       "registrationDate": "2026-11-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_icheon-ceramic-marathon-2027",
@@ -4937,7 +4965,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_youth-race-seongbuk-2027",
@@ -4956,7 +4984,7 @@
       "registrationDate": "2026-12-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_seongju-chamoe-marathon-2027",
@@ -4975,7 +5003,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_nanum-race-busan-2027",
@@ -4994,7 +5022,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_pohang-steel-marathon-2027",
@@ -5013,7 +5041,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_seoul-marathon-2027",
@@ -5032,7 +5060,7 @@
       "registrationDate": "2026-06-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_busan-yeongdo-taejongdae-trail-2027",
@@ -5051,7 +5079,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_asan-hope-sharing-marathon-2027",
@@ -5070,7 +5098,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61530",
@@ -5085,7 +5113,7 @@
       "bookingUrl": "https://ticket.yes24.com/Perf/61530",
       "bookingLabel": "YES24 예매",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_chuncheon-soyanggang-spring-2027",
@@ -5104,7 +5132,7 @@
       "registrationDate": "2026-12-02",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_kimdaejung-peace-2027",
@@ -5123,7 +5151,7 @@
       "registrationDate": "2026-12-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_taehwagang-international-marathon-2027",
@@ -5142,7 +5170,7 @@
       "registrationDate": "2027-01-01",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_hapcheon-cherry-blossom-2027",
@@ -5161,7 +5189,7 @@
       "registrationDate": "2026-12-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_yeonggwang-gwangpung-2027",
@@ -5183,7 +5211,7 @@
       "registrationDate": "2026-09-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jeju-mbc-peace-marathon-2027",
@@ -5202,7 +5230,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jangsu-trail-spring-2027",
@@ -5221,7 +5249,7 @@
       "registrationDate": "2026-12-02",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_61287",
@@ -5242,7 +5270,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18878"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_burning-run-2027",
@@ -5261,7 +5289,7 @@
       "registrationDate": "2027-01-04",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_yeongju-sobaeksan-marathon-2027",
@@ -5280,7 +5308,7 @@
       "registrationDate": "2026-11-23",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_gunsan-saemangeum-marathon-2027",
@@ -5299,7 +5327,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_patagonia-jeju-trail-2027",
@@ -5318,7 +5346,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_yangcheon-marathon-2027",
@@ -5337,7 +5365,7 @@
       "registrationDate": "2027-01-05",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_gimje-trail-race-2027",
@@ -5356,7 +5384,45 @@
       "registrationDate": "2026-12-08",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "marathon_seongnam-run-festival-2027",
+      "kind": "marathon",
+      "title": "2027 성남 런 페스티벌",
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "venue": "탄천종합운동장",
+      "region": "경기",
+      "address": "경기도 성남시 분당구 탄천로 215",
+      "sourceUrl": "https://runningon.co.kr/races/seongnam-run-festival-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "https://snrun.co.kr/",
+      "bookingUrl": "https://snrun.co.kr/registration",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationDate": "2026-12-22",
+      "registrationStatus": "PreOrder",
+      "sales": [],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "marathon_world-run-marathon-festa-2027",
+      "kind": "marathon",
+      "title": "2027 월드런 마라톤 페스타",
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "venue": "금산 인삼 엑스포 광장",
+      "region": "충남",
+      "address": "충남 금산군 금산읍 신대리 408 (금산인삼엑스포주차장)",
+      "sourceUrl": "https://runningon.co.kr/races/world-run-marathon-festa-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a",
+      "bookingUrl": "https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationDate": null,
+      "registrationStatus": "InStock",
+      "sales": [],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_incheon-k-marathon-2027",
@@ -5375,7 +5441,7 @@
       "registrationDate": "2026-10-22",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_utmb-index-17san-90k-2027",
@@ -5394,7 +5460,7 @@
       "registrationDate": "2026-03-17",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_seoul-trailrun-2027",
@@ -5413,7 +5479,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_sntr-spring-2027",
@@ -5432,7 +5498,7 @@
       "registrationDate": "2027-01-01",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_gijang-oceanview-marathon-2027",
@@ -5451,7 +5517,7 @@
       "registrationDate": "2026-11-01",
       "registrationStatus": "SoldOut",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_hanyang-doseong-trail-2027",
@@ -5470,7 +5536,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_nanum-race-yongin-2027",
@@ -5492,7 +5558,7 @@
       "registrationDate": "2026-11-27",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_mudeungsan-trail-2027",
@@ -5511,7 +5577,7 @@
       "registrationDate": "2026-12-04",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_gangneung-okgye-heonhwaro-11k-2027",
@@ -5530,7 +5596,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_pohang-tongil-marathon-2027",
@@ -5549,7 +5615,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_deogyusan-yukgu-trail-2027",
@@ -5568,7 +5634,7 @@
       "registrationDate": "2026-01-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_mudeungsan-mudolgil-2027",
@@ -5587,7 +5653,26 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "marathon_dtrail-spring-daedeok-2027",
+      "kind": "marathon",
+      "title": "2027 디트레일 스프링 인 대덕",
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "venue": "장동 계족산 황토길 입구",
+      "region": "대전",
+      "address": "장동 계족산 황토길 입구",
+      "sourceUrl": "https://runningon.co.kr/races/dtrail-spring-daedeok-2027",
+      "sourceName": "러닝온 공개 일정",
+      "officialUrl": "https://dtrail.co.kr/daedeok",
+      "bookingUrl": "https://dtrail.co.kr/daedeok",
+      "bookingLabel": "주최 측 참가 신청",
+      "registrationDate": null,
+      "registrationStatus": "",
+      "sales": [],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_hyrox-incheon-2027",
@@ -5606,7 +5691,7 @@
       "registrationDate": "2026-12-03",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_sawe-invitational-geumsan-2027",
@@ -5625,7 +5710,7 @@
       "registrationDate": null,
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jirisan-utmb-itra-2027",
@@ -5644,7 +5729,7 @@
       "registrationDate": "2026-05-25",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_seoul-citizen-marathon-2027",
@@ -5663,7 +5748,7 @@
       "registrationDate": "2027-01-18",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_geoje-100k-2027",
@@ -5682,7 +5767,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_geumgang-ultra-marathon-2027",
@@ -5701,7 +5786,7 @@
       "registrationDate": "2026-12-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_saebyeok-gangbyeon-2027",
@@ -5720,7 +5805,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_masters-half-2027",
@@ -5739,7 +5824,7 @@
       "registrationDate": "2026-12-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_samsam-trailrun-uijeongbu-2027",
@@ -5755,10 +5840,10 @@
       "officialUrl": "https://samsamis.com/78",
       "bookingUrl": "https://samsamis.com/78",
       "bookingLabel": "주최 측 참가 신청",
-      "registrationDate": "2026-12-11",
+      "registrationDate": "2026-12-10",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_baegyangsan-forest-run-2027",
@@ -5777,7 +5862,7 @@
       "registrationDate": "2027-01-01",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_ansan-inwangsan-bugaksan-trail-2027",
@@ -5796,7 +5881,7 @@
       "registrationDate": "2026-07-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jangsu-coolvalley-trail-2027",
@@ -5815,7 +5900,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_uiit-ulleungdo-trail-2027",
@@ -5834,7 +5919,7 @@
       "registrationDate": null,
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_baengnyeonsan-ansan-trail-2027",
@@ -5853,7 +5938,7 @@
       "registrationDate": "2026-11-01",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_cheonggye-beombawi-inreungsan-trail-2027",
@@ -5872,7 +5957,7 @@
       "registrationDate": "2026-06-20",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_yeongnam-alps-9peaks-2027",
@@ -5891,7 +5976,7 @@
       "registrationDate": "2027-04-01",
       "registrationStatus": "PreOrder",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jangsu-night-trail-2027",
@@ -5910,7 +5995,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jirisan-kimwangi-jongju-2027",
@@ -5929,7 +6014,7 @@
       "registrationDate": "2026-08-16",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_red-food-race-2027",
@@ -5948,7 +6033,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_jangsu-trail-fall-2027",
@@ -5967,7 +6052,7 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_seorak-gongnyong-utmb-2027",
@@ -5986,7 +6071,7 @@
       "registrationDate": "2026-09-10",
       "registrationStatus": "InStock",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "marathon_asan-yisunsin-trail-2027",
@@ -6005,28 +6090,217 @@
       "registrationDate": null,
       "registrationStatus": "",
       "sales": [],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
-      "id": "concert_notice_18959",
+      "id": "concert_notice_18978",
       "kind": "concert",
-      "title": "[진주] 2027 진성 단독 토크콘서트 ＂진성쑈＂",
+      "title": "단독판매 2027 우리들의 발라드2 전국투어 콘서트 - 고양",
       "startDate": null,
       "endDate": null,
       "venue": "공연일·장소는 예매 공지 확인",
       "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18959",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18978",
       "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18959",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18978",
       "bookingLabel": "예매 공지·접수 링크",
       "sales": [
         {
           "label": "일반예매",
-          "at": "2026-12-16T13:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18959"
+          "at": "2026-12-14T19:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18978"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18977",
+      "kind": "concert",
+      "title": "단독판매 2027 우리들의 발라드2 전국투어 콘서트 - 춘천",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18977",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18977",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T18:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18977"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18976",
+      "kind": "concert",
+      "title": "단독판매 2027 우리들의 발라드2 전국투어 콘서트 - 전주",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18976",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18976",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T17:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18976"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18975",
+      "kind": "concert",
+      "title": "단독판매 2027 우리들의 발라드2 전국투어 콘서트 - 울산",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18975",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18975",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T16:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18975"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18974",
+      "kind": "concert",
+      "title": "단독판매 2027 우리들의 발라드2 전국투어 콘서트 - 용인",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18974",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18974",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T15:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18974"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18973",
+      "kind": "concert",
+      "title": "단독판매 2027 우리들의 발라드2 전국투어 콘서트 - 인천",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18973",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18973",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T14:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18973"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18970",
+      "kind": "concert",
+      "title": "단독판매 Bleech 9:3 BABO",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18970",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18970",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-14T12:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18970"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18969",
+      "kind": "concert",
+      "title": "단독판매 김건모. 35TH ANNIVERSARY LIVE TOUR - 인천",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18969",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18969",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-16T15:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18969"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18968",
+      "kind": "concert",
+      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 ＇김장훈, 다시 날다＇ - 안산",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18968",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18968",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-11T20:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18968"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
+    },
+    {
+      "id": "concert_notice_18967",
+      "kind": "concert",
+      "title": "2027 변진섭 전국투어 콘서트 : 변천사 시즌2.7 : 시간여행 - 안산",
+      "startDate": null,
+      "endDate": null,
+      "venue": "공연일·장소는 예매 공지 확인",
+      "region": "",
+      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18967",
+      "sourceName": "YES24 티켓오픈 공지",
+      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18967",
+      "bookingLabel": "예매 공지·접수 링크",
+      "sales": [
+        {
+          "label": "일반예매",
+          "at": "2026-12-11T20:00:00+09:00",
+          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18967"
+        }
+      ],
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_notice_18958",
@@ -6047,7 +6321,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18958"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_notice_18957",
@@ -6068,7 +6342,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18957"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_notice_18956",
@@ -6089,7 +6363,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18956"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_notice_18955",
@@ -6110,7 +6384,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18955"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_notice_18952",
@@ -6131,7 +6405,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18952"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_notice_18943",
@@ -6152,7 +6426,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18943"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_notice_18942",
@@ -6173,7 +6447,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18942"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     },
     {
       "id": "concert_notice_18926",
@@ -6194,7 +6468,7 @@
           "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18926"
         }
       ],
-      "checkedAt": "2026-12-09T04:29:28.418Z"
+      "checkedAt": "2026-12-10T08:41:21.738Z"
     }
   ]
 }
