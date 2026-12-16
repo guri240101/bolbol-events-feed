@@ -6010,48 +6010,6 @@
         }
       ],
       "checkedAt": "2026-12-16T09:03:30.189Z"
-    },
-    {
-      "id": "concert_notice_18969",
-      "kind": "concert",
-      "title": "단독판매 김건모. 35TH ANNIVERSARY LIVE TOUR - 인천",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18969",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18969",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-16T15:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18969"
-        }
-      ],
-      "checkedAt": "2026-12-16T09:03:30.189Z"
-    },
-    {
-      "id": "concert_notice_18942",
-      "kind": "concert",
-      "title": "단독판매 【Minami (美波)】 Timesick Traveler 2027 in Seoul 티켓오픈 안내",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18942",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18942",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-16T18:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18942"
-        }
-      ],
-      "checkedAt": "2026-12-16T09:03:30.189Z"
     }
   ]
 }
