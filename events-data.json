@@ -5985,27 +5985,6 @@
       "checkedAt": "2026-12-29T02:43:53.966Z"
     },
     {
-      "id": "concert_notice_19028",
-      "kind": "concert",
-      "title": "김창옥 토크콘서트 시즌5 - 평택",
-      "startDate": null,
-      "endDate": null,
-      "venue": "공연일·장소는 예매 공지 확인",
-      "region": "",
-      "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19028",
-      "sourceName": "YES24 티켓오픈 공지",
-      "bookingUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19028",
-      "bookingLabel": "예매 공지·접수 링크",
-      "sales": [
-        {
-          "label": "일반예매",
-          "at": "2026-12-29T14:00:00+09:00",
-          "sourceUrl": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19028"
-        }
-      ],
-      "checkedAt": "2026-12-29T02:43:53.966Z"
-    },
-    {
       "id": "concert_notice_19024",
       "kind": "concert",
       "title": "단독판매 산보 단독 콘서트 : 이제 봄이거덩요",
